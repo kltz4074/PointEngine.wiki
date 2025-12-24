@@ -16,7 +16,7 @@ Even though it's still in the **very early stages** of development, it already p
 
 ### Quick Links
 - [Learning Path – Start Here!](Learning-Path)
-- [Project Setup & IDE](Learning-Path#2-project-setup--ide-choosing)
+- [Project Setup & IDE](Learning-Path#2-project-setup--ide-choosing) <!-- я хз как это фиксится но оно не работоет -->
 - [Basic Examples](Examples)
 - [API Reference](API-Reference)
 - [Roadmap](https://github.com/kltz4074/PointEngine#roadmap)

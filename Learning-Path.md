@@ -1,13 +1,14 @@
 # Learning Path – How to Get Started with PointEngine
 
-this guide will guide you how to build & run PointEngine 
+this tutorial will guide you how to build & run PointEngine 
 
 ## Before You Start
-- Make sure you have a working C++17 (or newer) compiler
-- Install CMake 3.26+
-- Install Git
+Make sure you have installed:
+- C++17 (or newer) compiler
+- CMake 3.26+
+- Git
 
-## 1. Installation dependencies
+## 1. Installation Dependencies
 
 ### Windows
 
@@ -23,42 +24,45 @@ brew install cmake git
 
 ### Linux
 ```bash
-sudo apt install cmake git
-sudo pacman -S cmake git
+sudo apt install cmake git # Debian based (e.g. Ubuntu, Debian, etc.)
+
+sudo pacman -S cmake git # Arch based
+
+sudo dnf install cmake git # Fedora (Red hat) based
 ```
 
 # 2. Project Setup & IDE
 
-### recommended IDE's:
+### Recommended IDE's:
+<!-- честно хз я бы комменты про ideшки удалил но лан сам решай -->
+- VScode (main developer uses it for coding this project)**
+- CLion (clion hasn't been tested but i think it's ok)
+- nvim/vim (it's just ok ^_-) (nah it's actually the GOAT -griesson)
 
-- vscode (main developer uses it for coding this project)**
-- CLion (clion didn't tested for this project but i think it's ok)
-- nvim/vim (it's just ok ^_-)
+### Project Setup:
 
-### project Setup:
-
-### 1. downloading source code of PointEngine 
+### 1. Downloading Source Code
 ```bash
 git clone https://github.com/kltz4074/PointEngine
 cd PointEngine
-mkdir build
 ```
 
-after this you can build or open this folder from you favorite IDE ;)
+now you can build or open this folder from you favorite IDE ;)
  
-### 3. building 
+### 3. Building 
 ```bash
+mkdir build
 cd build
 cmake ..
-cmake --build .. --config Release
+cmake --build . --config Release
 ```
 
-### 4. running
+### 4. Running
 ```bash
-cd ..
-start build/PointEngine.exe # for windows
-./build/PointEngine # for linux or macOS
+start PointEngine.exe # for windows
+.PointEngine # for linux or macOS
 ```
 
-## and if all right the game will run :)
+## And if you've done everything right the game will run :)
+[Previous page](Home) [Continue](Examples)
 
