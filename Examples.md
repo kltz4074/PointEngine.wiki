@@ -25,11 +25,9 @@ GameObject class (which Mesh class inherit) has following members:
 |
 |           ┌ position [x,y,z (glm::vec3)]
 |           |
-|           ├ rotation [x,y,z (glm::vec3)]
-├ transform ┤
-|           ├ scale [x,y,z (glm::vec3)]
+├ transform ┤ rotation [x,y,z (glm::vec3)]
 |           |
-|           └ GetMatrix() [returns 3D identity matrix I guess (glm::mat4)]
+|           └ scale [x,y,z (glm::vec3)]
 |
 ├ Start() [runs at start, individual for every child class]
 |
@@ -49,13 +47,9 @@ Mesh class inherit GameObject, and adds following members:
 |          |
 |          └ shader [(Shader*)]
 |
-|          ┌ LoadModel(const std::string& ObjPath)
-|          |
-├ model    ┤ loadOBJ(const std::string& ObjPath) [loads OBJ model]
-|          |
-|          └ setupMesh() [sets up mesh (wow)]
-|
-└ Draw(Shader shader)
+|        ┌
+└ model  ┤ LoadModel(const std::string& ObjPath)
+         └    
 ```
 With that being said, here's an example of possible mesh parameters:
 ```cpp
